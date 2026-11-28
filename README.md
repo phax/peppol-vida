@@ -137,7 +137,7 @@ to build the solution.
 
 # News and noteworthy
 
-v0.11.3 - work in progress
+v0.11.3 - 2026-11-28
 * `initFromInvoice` and `initFromCreditNote` of all ReportedTransaction builders now only take the `cac:PartyTaxScheme` with the TaxScheme ID `VAT` for the Seller VAT identifier (BT-31), the Buyer VAT identifier (BT-48) and the Seller tax representative VAT identifier (BT-63).
   Previously the first one was used, so e.g. a Seller tax registration identifier (BT-32) listed first resulted in a wrong Invoice UUID (TDT-017).
   If no such entry is present, the value stays `null`.
