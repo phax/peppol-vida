@@ -42,6 +42,8 @@ Three Maven modules with strict build order (each depends on the previous):
    - `PeppolViDATDDValidator` — Schematron validation using XSLTs in `external/schematron/2026-09-14/`; the deprecated TDD v1.0.0 rules in `external/schematron/2026-06-02/` are kept for legacy documents
    - `PeppolViDATDD110Marshaller` — read/write TDD XML
 
+The library version is available at runtime via `com.helger.peppol.vida.tdd.CPeppolVidaVersion.BUILD_VERSION` (and `BUILD_TIMESTAMP`), read via `BuildVersionInfo` (ph-commons 12.9.2+) from `peppol-vida-tdd-datatypes/src/main/resources/peppol-vida-version.properties`. That file is filtered by Maven (`${project.version}`, `${maven.build.timestamp}`); the `peppol-vida-tdd-datatypes` POM filters `*.properties` resources only.
+
 ## Architecture
 
 **Builder pattern** is used throughout with fluent APIs:
